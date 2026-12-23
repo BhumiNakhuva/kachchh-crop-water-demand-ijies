@@ -1,0 +1,4 @@
+Configuration,Feature_Count,Test_RMSE_mm_month,Test_MAE_mm_month,Test_R2
+Weather Only (W),11,21.9136,17.3825,0.4845
+Weather + EO (W+EO),18,21.1495,15.8927,0.5198
+Weather + EO + Quality (W+EO+Q),20,20.928,15.856,0.5298
