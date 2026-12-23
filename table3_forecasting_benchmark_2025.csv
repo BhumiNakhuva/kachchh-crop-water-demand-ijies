@@ -1,7 +1,0 @@
-Model,Test_RMSE_mm_month,Test_MAE_mm_month,Test_R2
-Persistence Baseline,22.1164,13.7164,0.4749
-Climatology (Taluk-Month),18.0328,11.8777,0.6509
-Ridge Regression,22.0017,16.9192,0.4803
-Random Forest,20.928,15.856,0.5298
-XGBoost,21.8443,16.3104,0.4877
-Hybrid Residual XGBoost,20.4833,13.417,0.5496
