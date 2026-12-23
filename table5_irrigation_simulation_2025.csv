@@ -1,0 +1,13 @@
+Crop_Season,Strategy,Mean_Irr_mm,Water_Savings_pct,WUE_kg_m3,IWP_kg_m3
+Wheat (Rabi),Fixed Calendar,375.0,0.0,1.29,1.01
+Wheat (Rabi),FAO-56 Deterministic,276.4,26.3,1.29,1.37
+Wheat (Rabi),Evidence-Aware Adaptive,277.0,26.1,1.29,1.37
+Cotton (Kharif),Fixed Calendar,375.0,0.0,0.53,0.49
+Cotton (Kharif),FAO-56 Deterministic,23.0,93.9,0.53,8.04
+Cotton (Kharif),Evidence-Aware Adaptive,32.8,91.3,0.53,5.65
+Groundnut (Kharif),Fixed Calendar,375.0,0.0,0.69,0.56
+Groundnut (Kharif),FAO-56 Deterministic,7.3,98.1,0.69,28.82
+Groundnut (Kharif),Evidence-Aware Adaptive,6.9,98.2,0.69,30.34
+Castor (Annual),Fixed Calendar,450.0,0.0,0.64,0.53
+Castor (Annual),FAO-56 Deterministic,88.2,80.4,0.64,2.72
+Castor (Annual),Evidence-Aware Adaptive,114.8,74.5,0.64,2.09
